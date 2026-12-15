@@ -1,0 +1,25 @@
+{
+  "name": "topclosetvault",
+  "version": "1.0.0",
+  "description": "\"# TopClosetVault\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tailwindcss -i ./web/shared-ui/src/input.css -o ./web/shared-ui/static/css/output.css --minify"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pratham3900/TopClosetVault.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Pratham3900/TopClosetVault/issues"
+  },
+  "homepage": "https://github.com/Pratham3900/TopClosetVault#readme",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

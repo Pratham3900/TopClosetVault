@@ -1,0 +1,16 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}TopClosetVault{% endblock %}</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Marcellus&display=swap" rel="stylesheet">
+  <link href="{% static 'css/output.css' %}" rel="stylesheet">
+</head>
+<body class="min-h-screen flex flex-col bg-white text-vault font-body">
+  {% include "partials/header.html" %}
+  <main class="flex-1">{% block content %}{% endblock %}</main>
+  {% include "partials/footer.html" %}
+</body>
+</html>
