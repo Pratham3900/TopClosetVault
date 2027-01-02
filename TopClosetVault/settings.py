@@ -20,12 +20,8 @@ INSTALLED_APPS = [
     "core",
     "accounts",
     "catalog",
-    "cart",
     "orders",
     "consignments",
-    "authenticity",
-    "valuation",
-    "shipping",
 ]
 
 MIDDLEWARE = [

@@ -10,6 +10,5 @@ class SetupTests(TestCase):
         self.assertTemplateUsed(response, "core/home.html")
 
     def test_apps_registered(self):
-        for name in ["core", "accounts", "catalog", "cart", "orders",
-                     "consignments", "authenticity", "valuation", "shipping"]:
+        for name in ["core", "accounts", "catalog", "orders", "consignments"]:
             self.assertTrue(apps.is_installed(name), name)
